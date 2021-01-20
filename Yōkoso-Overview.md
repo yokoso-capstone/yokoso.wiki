@@ -9,6 +9,8 @@ Vivian Diec | Developer & PM
 Megan Hong | Developer
 
 ## Project Name
+Yōkoso
+
 ## Objective
 
 # Architecture
