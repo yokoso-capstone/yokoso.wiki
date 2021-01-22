@@ -18,6 +18,11 @@ Yōkoso
 - Help landlords get make postings to get a wider reach
 - Verify students and landlords
 
+### Criteria for success
+
+- Performant production grade service that scales
+- Professional UI and UX
+
 # Architecture
 ## Anticipated Architecture
 
@@ -56,7 +61,7 @@ As outlined in their [Serverless Next.js At The Edge post](https://www.serverles
 
 #### Scaling
 
-Mitigate serverless AWS cloud infrastructure that supports auto-scaling.
+Mitigate scaling concerns using serverless AWS cloud infrastructure that supports horizontal auto-scaling.
 
 #### Costs
 
