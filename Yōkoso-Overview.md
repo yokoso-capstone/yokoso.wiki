@@ -20,15 +20,35 @@ Yōkoso
 
 # Architecture
 ## Anticipated Architecture
+
+Auto-scaling and serverless application built on AWS cloud infrastructure.
+
+Using the open source [Serverless Framework](https://www.serverless.com/), we aim to achieve the following architecture deployed to AWS.
+
+![](https://s3-us-west-2.amazonaws.com/assets.blog.serverless.com/serverless-nextjs/serverless_nextjs_lambda_edge_aws_architecture.png)
+
+As outlined in their [Serverless Next.js At The Edge post](https://www.serverless.com/blog/serverless-nextjs):
+
+> Three Cache Behaviours are created in CloudFront.
+>
+> The first 2. `_next/*` and `static/*` forward the requests to S3.
+>
+> The 3rd. is associated to a lambda function which is responsible for handling three types of requests.
+>
+> 1. Server side rendered page. Any page that defines `getInitialProps` method will be rendered at this level and the response is returned immediately to the user.
+> 2. Statically optimised page. Requests to pages that were pre-compiled by next to HTML are forwarded to S3 where the HTML is stored.
+> 3. Public resources. These are requests to root level resources like `/robots.txt`, `/favicon.ico`, `/manifest.json` etc. These are also forwarded to S3 where these resources can be found.
+
 #### Front End
-- Next.js
+- React/Next.js
 #### Server
 - Node.js
 - Express.js
+- Next.js
 #### Back End
 - DynamoDB
 - S3 Storage
-- Cloud front
+- CloudFront
 - Lambda@Edge functions
 
 # Challenges
@@ -57,7 +77,7 @@ Form of identification to ensure the user is a real person and information to ho
 - TypeScript
 - Node
 - AWS
-  - Cloudfront
+  - CloudFront
   - Lambda@Edge
   - S3 Storage
   - Dynamo DB
