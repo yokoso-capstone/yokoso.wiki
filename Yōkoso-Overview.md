@@ -66,6 +66,34 @@ As outlined in their [Serverless Next.js At The Edge post](https://www.serverles
 Form of identification to ensure the user is a real person and information to hold them liable for listings that break guidelines/ policies
 
 # Release
+## Process
+
+### Requirements & UI/UX
+
+1. Form initial requirements after gathering user needs (from both tenants and landlords)
+2. Form design system and style guide for application UI
+3. Create mock-ups and prototypes of pages with various user flows using Figma (mobile and desktop)
+4. Validate initial requirements with mock-ups and prototypes
+5. Refine requirements and mock-ups until fully validated and satisfies user needs
+
+### Development
+
+#### Front-end
+
+1. Create reusable component library from mock-ups
+2. Set up structure and common layout for each page
+3. Implement the pages considering dynamic data, authentication, and authorization (DynamoDB, S3, and Cognito)
+
+#### Back-end & Architecture
+
+1. Design NoSQL data model
+2. Setup and configure database with [DynamoDB and Serverless Framework](https://www.serverless.com/dynamodb)
+3. Deploy on AWS using [Serverless Next.js At The Edge post](https://www.serverless.com/blog/serverless-nextjs)
+
+#### CI & CD
+
+Use GitHub Actions to run continuous integration and deployment pipeline.
+
 ## Initial Release
 - Landing page
 - User creation
@@ -80,4 +108,4 @@ Form of identification to ensure the user is a real person and information to ho
   - CloudFront
   - Lambda@Edge
   - S3 Storage
-  - Dynamo DB
+  - DynamoDB
