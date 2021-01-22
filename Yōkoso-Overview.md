@@ -88,7 +88,7 @@ Form of identification to ensure the user is a real person and information to ho
 
 1. Design NoSQL data model
 2. Setup and configure database with [DynamoDB and Serverless Framework](https://www.serverless.com/dynamodb)
-3. Deploy on AWS using [Serverless Next.js At The Edge post](https://www.serverless.com/blog/serverless-nextjs)
+3. Deploy on AWS using [Serverless Next.js At The Edge](https://www.serverless.com/blog/serverless-nextjs)
 
 #### CI & CD
 
