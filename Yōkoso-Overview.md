@@ -53,13 +53,38 @@ As outlined in their [Serverless Next.js At The Edge post](https://www.serverles
 
 # Challenges
 ## Engineering Challenges
-- Scaling
-- Costs
-- SEO
-- Security
-- Technical debt
-- Malicious actors/attackers
-- Integration and deployment pipelines
+
+#### Scaling
+
+Mitigate serverless AWS cloud infrastructure that supports auto-scaling.
+
+#### Costs
+
+Since we are using a pay-as-you-go or usage-based back-end and infrastructure services, the main concerns for cost are from an increase in users and malicious attackers.
+An increase in users is not troubling as it is natural and provides opportunity for greater revenue which would cover the additional cost.
+However, malicious attackers are always a concern.
+That risk can be mitigated through proper security, rate limiting, and DDOS prevention.
+
+#### SEO
+
+As a site with many user posts that each create a unique page, search engine optimization is very important.
+We are using Next.js to statically generate and server side render pages for best performance.
+
+#### Security
+
+We will ensure a secure application through proper authentication and authorization when dealing with non-public data.
+
+#### Malicious actors/attackers
+
+As previously mentioned, this risk can be mitigated through proper security (including authentication and authorization), rate limiting, and DDOS prevention.
+
+#### Integration and deployment pipelines
+
+We will use GitHub actions with AWS and Serverless Framework.
+
+#### Technical Debt
+
+We are using a robust architecture that will scale and likely hold up over time without the need of a major overhaul.
 
 ## Legal & Social
 ### User validation
