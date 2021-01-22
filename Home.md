@@ -1,1 +1,1 @@
-Welcome to the frontend wiki!
+Welcome to the Yōkoso wiki!
