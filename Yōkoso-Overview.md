@@ -46,6 +46,7 @@ As outlined in their [Serverless Next.js At The Edge post](https://www.serverles
 
 #### Front End
 - React/Next.js
+- Chakra UI
 #### Server
 - Node.js
 - Express.js
