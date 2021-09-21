@@ -132,6 +132,7 @@ Use GitHub Actions to run continuous integration and deployment pipeline.
 - Filter through listings
 
 ## Tool Setup
+### Developer Tools
 - Next.js
 - TypeScript
 - Node
@@ -140,3 +141,6 @@ Use GitHub Actions to run continuous integration and deployment pipeline.
   - Lambda@Edge
   - S3 Storage
   - DynamoDB
+
+### PM Tools
+- Github
